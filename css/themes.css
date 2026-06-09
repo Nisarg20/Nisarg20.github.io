@@ -1,0 +1,58 @@
+/* ============================================================
+   THEMES — light & dark, rose-led with a teal complement
+   The palette is built around raspberry rose; teal is its
+   complement and is reserved for links and secondary accents.
+   ============================================================ */
+
+:root {
+  /* Light theme (default) */
+  --bg: #fff6f8;            /* blush paper */
+  --surface: #ffffff;
+  --surface-2: #fdeef3;
+  --ink: #2b2127;           /* warm charcoal */
+  --muted: #7a6670;
+  --rose: #b23a65;          /* primary */
+  --rose-strong: #93264e;
+  --rose-soft: #f3cbd8;
+  --teal: #2f7a6f;          /* complement — links, secondary */
+  --line: #e9d3db;
+  --shadow: 0 10px 30px rgba(178, 58, 101, 0.08);
+
+  --globe-bg: #fff6f8;
+  --globe-atmosphere: #e886ab;
+
+  --font-display: "Fraunces", Georgia, serif;
+  --font-body: "Inter", system-ui, -apple-system, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+}
+
+[data-theme="dark"] {
+  --bg: #1b1418;            /* plum charcoal */
+  --surface: #251c21;
+  --surface-2: #2d2128;
+  --ink: #f4e9ed;
+  --muted: #b79aa6;
+  --rose: #f08cad;
+  --rose-strong: #f6aec5;
+  --rose-soft: #4a2a38;
+  --teal: #6fc7b8;
+  --line: #3a2b33;
+  --shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+
+  --globe-bg: #1b1418;
+  --globe-atmosphere: #f08cad;
+}
+
+/* Smooth theme transition */
+html.theme-transition,
+html.theme-transition * {
+  transition: background-color 0.3s ease, color 0.3s ease,
+    border-color 0.3s ease !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html.theme-transition,
+  html.theme-transition * {
+    transition: none !important;
+  }
+}

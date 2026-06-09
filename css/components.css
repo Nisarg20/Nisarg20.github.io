@@ -1,0 +1,251 @@
+/* ============================================================
+   COMPONENTS — globe, stats, publications, personal page
+   ============================================================ */
+
+/* ---------- Home hero ---------- */
+.hero h1 .accent {
+  color: var(--rose);
+  font-style: italic;
+}
+
+.hero .lede {
+  color: var(--muted);
+  font-size: 1.05rem;
+  max-width: 56ch;
+}
+
+/* ---------- Globe panel ---------- */
+.globe-panel {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  box-shadow: var(--shadow);
+  overflow: hidden;
+}
+
+.globe-panel .globe-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1.1rem 1.4rem 0;
+  flex-wrap: wrap;
+}
+
+.globe-panel h3 { margin: 0; }
+
+.globe-panel .globe-note {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--muted);
+}
+
+#globe-container {
+  width: 100%;
+  height: 440px;
+  position: relative;
+}
+
+#globe-container canvas { outline: none; }
+
+.globe-loading {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  color: var(--muted);
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+}
+
+.demo-badge {
+  display: none;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  padding: 0.15rem 0.6rem;
+  border-radius: 999px;
+  background: var(--rose-soft);
+  color: var(--rose-strong);
+}
+
+[data-theme="dark"] .demo-badge { color: var(--rose); }
+
+.demo-badge.visible { display: inline-block; }
+
+/* ---------- Stats row ---------- */
+.stats-row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+  margin-top: 1.2rem;
+}
+
+.stat-card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 1.1rem 1.3rem;
+  position: relative;
+  overflow: hidden;
+}
+
+.stat-card::after {
+  content: "";
+  position: absolute;
+  left: 1.3rem;
+  right: 1.3rem;
+  bottom: 0.9rem;
+  height: 1px;
+  background: var(--line);
+}
+
+.stat-card .stat-value {
+  font-family: var(--font-display);
+  font-size: 2.1rem;
+  font-weight: 600;
+  color: var(--rose);
+  line-height: 1;
+}
+
+.stat-card .stat-label {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  color: var(--muted);
+  margin-top: 0.45rem;
+  margin-bottom: 0.8rem;
+}
+
+/* ---------- Publications ---------- */
+.pub-year {
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  color: var(--rose);
+  letter-spacing: 0.1em;
+  margin: 2.2rem 0 0.8rem;
+}
+
+.pub-item {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--rose-soft);
+  border-radius: 10px;
+  padding: 1rem 1.3rem;
+  margin-bottom: 0.9rem;
+  transition: border-color 0.15s ease, transform 0.15s ease;
+}
+
+.pub-item:hover {
+  border-left-color: var(--rose);
+}
+
+.pub-item .pub-title {
+  font-weight: 600;
+  font-size: 1.02rem;
+  margin: 0 0 0.25rem;
+}
+
+.pub-item .pub-authors {
+  color: var(--muted);
+  font-size: 0.88rem;
+  margin: 0 0 0.25rem;
+}
+
+.pub-item .pub-authors .me {
+  color: var(--rose);
+  font-weight: 600;
+}
+
+.pub-item .pub-venue {
+  font-style: italic;
+  font-size: 0.88rem;
+  margin: 0 0 0.6rem;
+}
+
+.pub-item .pub-links {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.pub-item .pub-links a {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.05em;
+  padding: 0.18rem 0.65rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  color: var(--teal);
+}
+
+.pub-item .pub-links a:hover {
+  border-color: var(--teal);
+  border-bottom: 1px solid var(--teal);
+}
+
+/* ---------- Personal page ---------- */
+.hobby-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 1rem;
+}
+
+.hobby-card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 1.2rem 1.3rem;
+}
+
+.hobby-card h3 { margin-bottom: 0.4rem; }
+
+.hobby-card .period {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  color: var(--muted);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.hobby-card p {
+  font-size: 0.9rem;
+  color: var(--muted);
+  margin: 0.5rem 0 0;
+}
+
+/* Photo gallery */
+.photo-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 0.8rem;
+}
+
+.photo-grid figure {
+  margin: 0;
+  border-radius: 12px;
+  overflow: hidden;
+  background: var(--surface-2);
+  border: 1px solid var(--line);
+}
+
+.photo-grid img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.photo-grid figure:hover img { transform: scale(1.04); }
+
+.photo-grid figcaption {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--muted);
+  padding: 0.5rem 0.8rem;
+}
+
+@media (max-width: 720px) {
+  .stats-row { grid-template-columns: 1fr; }
+  #globe-container { height: 340px; }
+}

@@ -1,0 +1,24 @@
+[
+  {
+    "title": "Example Paper Title: Replace With a Real Publication",
+    "authors": "Your Name, Co-Author One, Co-Author Two",
+    "venue": "Journal of Mechanical Engineering Examples, Vol. 1",
+    "year": 2025,
+    "type": "Journal",
+    "pdf": "assets/pdf/example-paper-2025.pdf",
+    "doi": "10.0000/example.2025",
+    "code": "",
+    "slides": ""
+  },
+  {
+    "title": "A Second Example: Conference Paper Placeholder",
+    "authors": "Your Name, Advisor Name",
+    "venue": "Proceedings of an Example Conference (EXAMPLE 2024)",
+    "year": 2024,
+    "type": "Conference",
+    "pdf": "",
+    "doi": "",
+    "code": "",
+    "slides": ""
+  }
+]

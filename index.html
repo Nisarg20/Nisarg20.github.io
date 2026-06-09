@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home · Academic Site</title>
+  <meta name="description" content="Academic website — PhD candidate in Mechanical Engineering.">
+
+  <!-- Fonts: Fraunces (display) · Inter (body) · IBM Plex Mono (labels) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,500&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/themes.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+
+  <script src="config.js"></script>
+  <script src="js/theme.js"></script>
+</head>
+<body data-root=".">
+
+  <nav class="site-nav">
+    <div class="nav-inner">
+      <a class="brand" href="index.html">Your Name</a>
+      <button class="nav-burger" aria-label="Open menu">☰</button>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="pages/publications.html">Publications</a>
+        <a href="pages/personal.html">Personal</a>
+      </div>
+      <button class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle theme"></button>
+    </div>
+  </nav>
+
+  <main class="page">
+    <aside class="sidebar"><!-- rendered from config.js --></aside>
+
+    <div class="content">
+      <section class="hero">
+        <h1>Studying how things <span class="accent">move, bend, and hold</span>.</h1>
+        <p class="lede">
+          Welcome! I am a PhD candidate in Mechanical Engineering. This page collects my
+          research, publications, and a little of life outside the lab. Replace this
+          paragraph with a short introduction of your own.
+        </p>
+      </section>
+
+      <div class="dim-header">
+        <span class="dim-label">Visitors around the world</span>
+        <span class="dim-line"></span>
+      </div>
+
+      <section class="globe-panel">
+        <div class="globe-head">
+          <h3>Who has stopped by</h3>
+          <span>
+            <span class="demo-badge">demo data — connect Firebase to go live</span>
+            <span class="globe-note">one dot per region · larger means more visits</span>
+          </span>
+        </div>
+        <div id="globe-container">
+          <div class="globe-loading">spinning up the globe…</div>
+        </div>
+      </section>
+
+      <section class="stats-row" aria-label="Visitor statistics">
+        <div class="stat-card">
+          <div class="stat-value" id="stat-month">0</div>
+          <div class="stat-label">This month</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-value" id="stat-year">0</div>
+          <div class="stat-label">This year</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-value" id="stat-all">0</div>
+          <div class="stat-label">All time</div>
+        </div>
+      </section>
+
+      <div class="dim-header">
+        <span class="dim-label">Latest</span>
+        <span class="dim-line"></span>
+      </div>
+
+      <section>
+        <p>
+          See my <a href="pages/publications.html">publications</a>, or head to the
+          <a href="pages/personal.html">personal page</a> for everything that is not
+          research.
+        </p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer"></footer>
+
+  <!-- Globe libraries (CDN) -->
+  <script src="https://unpkg.com/three@0.160.0/build/three.min.js"></script>
+  <script src="https://unpkg.com/globe.gl@2.32.2/dist/globe.gl.min.js"></script>
+  <script src="https://unpkg.com/topojson-client@3.1.0/dist/topojson-client.min.js"></script>
+
+  <script src="js/site.js"></script>
+  <script src="js/stats.js"></script>
+  <script src="js/globe.js"></script>
+</body>
+</html>
+
+
+  

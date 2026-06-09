@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Publications · Academic Site</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,500&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="../css/themes.css">
+  <link rel="stylesheet" href="../css/base.css">
+  <link rel="stylesheet" href="../css/layout.css">
+  <link rel="stylesheet" href="../css/components.css">
+
+  <script src="../config.js"></script>
+  <script src="../js/theme.js"></script>
+</head>
+<body data-root="..">
+
+  <nav class="site-nav">
+    <div class="nav-inner">
+      <a class="brand" href="../index.html">Your Name</a>
+      <button class="nav-burger" aria-label="Open menu">☰</button>
+      <div class="nav-links">
+        <a href="../index.html">Home</a>
+        <a href="publications.html">Publications</a>
+        <a href="personal.html">Personal</a>
+      </div>
+      <button class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle theme"></button>
+    </div>
+  </nav>
+
+  <main class="page">
+    <aside class="sidebar"><!-- rendered from config.js --></aside>
+
+    <div class="content">
+      <h1>Publications</h1>
+      <p class="lede">
+        Journal articles, conference papers, and preprints, newest first.
+        PDFs open in a new tab.
+      </p>
+
+      <div class="dim-header">
+        <span class="dim-label">By year</span>
+        <span class="dim-line"></span>
+      </div>
+
+      <section id="pub-list">
+        <p>Loading…</p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer"></footer>
+
+  <script src="../js/site.js"></script>
+  <script src="../js/publications.js"></script>
+</body>
+</html>
